@@ -1,0 +1,6 @@
+# build_exe.ps1's output: the .exe goes to Releases, never into git.
+build/
+dist/
+__pycache__/
+.pytest_cache/
+*.pyc
